@@ -4,10 +4,10 @@
   box-sizing: border-box;
 }
 
+
+
 .bigbi_day_hidden_btn {
   position: absolute;
-  left: 15px;
-  top: 15px;
   width: 20rem;
   height: 10rem;
   z-index: 100;
@@ -28,6 +28,22 @@
   opacity: 0;
 }
 
+.portrait_orientation_location {
+  left: 15px;
+  bottom: 15px;
+  width: 10rem;
+  height: 20rem;
+}
+
+.portrait_orientation_location .btn_text {
+  transform: rotate(-90deg);
+}
+
+.landscape_orientation_location {
+  left: 15px;
+  top: 15px;
+}
+
 .bigbi_day_hidden_btn:hover {
   opacity: 1;
 }
@@ -45,6 +61,16 @@
   z-index: 1000;
 }
 
+#bigbi_day_menu.portrait_orientation_menu {
+  padding: 150px 1rem;
+  top: 0;
+  left: 0;
+  width: 100vh;
+  height: 100vw;
+  transform-origin: top left;
+  transform: rotate(-90deg) translateX(-100%) ;
+}
+
 h1 {
   margin-bottom: 38px;
   font-size: 5rem;
@@ -53,15 +79,13 @@ h1 {
 }
 
 .sandwich-grid {
-  display: flex;
-  gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
 }
 
-.sandwich-column {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  gap: 15px;
+.portrait_orientation_menu .sandwich-grid {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .sandwich-btn {
